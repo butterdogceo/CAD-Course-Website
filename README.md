@@ -1,6 +1,6 @@
 # CAD Course Website
 
-Source code for the CAD Course website. Learn more about us [in ABOUT_US.md](./ABOUT_US.md).
+Source code for the CAD Course website. Learn more about us [here](./ABOUT_US.md).
 
 ## Development
 
